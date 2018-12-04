@@ -147,6 +147,18 @@ we will always get the result we want.
 The code with workaround availables [here (placeholder)].  
 And that's it. I think that is what you came here for.
 
+## Further observation
+
+After the CPU execute the workaround code for some time, the key sequence seems to be stable at the reversed order, just as described in the reference manual. I don't know how to reset it back to the ascending order state, but there is no guarantee it will never change again. So I would recommend using the workaround solution even if your microcontrollers are fine with the EEPROM now, it works regardless of the ordering.
+
+## About the author (Plug)
+
+Sarun Rattanasiri  
+A full stack software architect, being able to work with small devices, complex enterprise backend systems, beautiful and robust frontend, and everything in between. Proficient in both business and technical languages. Not the smartest kid in the room, not a fast learner, but one who understands.  
+  
+In my free time, I like to read, sleep, and do some lite coding. I have a broad knowledge of many things. If you want to discuss just drop me an email at the same address as appeared on git commits in this repository. 
+
 ## Special thanks to people who documented the prior discoveries
+
 * Mark Stevens (https://blog.mark-stevens.co.uk/)
 * MCD Application Team of STMicroelectronics (https://www.st.com/)
