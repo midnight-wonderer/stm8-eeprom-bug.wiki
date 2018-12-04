@@ -52,7 +52,7 @@ You google for the solutions and ends up here.
 
 Perhaps, I got more luck than you people because the hardware faults in my application can reveal some info of the failure. I am storing counting value in the EEPROM. My code is not that much different from Mark Stevens', but since I am storing counting value, I immediately notice that for some reasons only even value has been saved to the EEPROM. This behavior also matched with [what Mark Stevens reported](https://blog.mark-stevens.co.uk/2013/09/storing-data-eeprom-stm8s/). However, in my case, unlike Mark Stephens', I can be sure that the failure is not random.  
   
-If you want to see what I see or testing out my software on your hardware you can grab the code with build instructions [here (placeholder)]
+If you want to see what I see or testing out my software on your hardware you can grab the code with build instructions [from this branch](https://github.com/midnight-wonderer/stm8-eeprom-bug/tree/st-recommended-method).
 
 ## Eureka
 
@@ -144,7 +144,9 @@ Write           | Write to EEPROM
 Lock            | Restrict EEPROM write
 ```
 we will always get the result we want.  
-The code with workaround availables [here (placeholder)].  
+  
+You can grab the example workaround code with full build instructions [from this branch](https://github.com/midnight-wonderer/stm8-eeprom-bug/tree/workaround-method).  
+  
 And that's it. I think that is what you came here for.
 
 ## Further observation
